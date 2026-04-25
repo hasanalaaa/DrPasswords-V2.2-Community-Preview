@@ -1,0 +1,39 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="720"><stop stop-color="#050811"/><stop offset="1" stop-color="#08111F"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7EE787"/><stop offset="1" stop-color="#58D5FF"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="22" stdDeviation="28" flood-color="#000" flood-opacity=".42"/></filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="120" cy="70" r="210" fill="#58D5FF" opacity=".12"/>
+  <circle cx="1130" cy="610" r="260" fill="#7EE787" opacity=".10"/>
+  <g filter="url(#shadow)">
+    <rect x="84" y="54" width="1112" height="612" rx="34" fill="#0B1220" stroke="#1F2B44"/>
+    <rect x="112" y="82" width="1056" height="76" rx="28" fill="#08111F" stroke="#1F2B44"/>
+    <rect x="134" y="96" width="48" height="48" rx="16" fill="url(#acc)"/>
+    <text x="148" y="128" font-family="Arial" font-size="18" fill="#061018" font-weight="900">DP</text>
+    <text x="198" y="113" font-family="Arial" font-size="22" fill="#F8FAFC" font-weight="900">Dr. Passwords</text>
+    <text x="198" y="139" font-family="Arial" font-size="14" fill="#99A8BD">Enterprise local secure portal</text>
+    <rect x="506" y="100" width="166" height="36" rx="18" fill="#0F172A" stroke="#1F2B44"/><text x="528" y="123" font-family="Arial" font-size="13" fill="#DCE6F3" font-weight="700">Board: T-Display-S3</text>
+    <rect x="690" y="100" width="112" height="36" rx="18" fill="#0F172A" stroke="#1F2B44"/><text x="716" y="123" font-family="Arial" font-size="13" fill="#DCE6F3" font-weight="700">CSV Ready</text>
+    <rect x="820" y="100" width="144" height="36" rx="18" fill="#0F172A" stroke="#1F2B44"/><text x="844" y="123" font-family="Arial" font-size="13" fill="#DCE6F3" font-weight="700">Typing Approved</text>
+    <rect x="112" y="184" width="670" height="174" rx="30" fill="#0F172A" stroke="#1F2B44"/>
+    <text x="146" y="226" font-family="Arial" font-size="16" fill="#7EE787" font-weight="900">COMMAND CENTER</text>
+    <text x="146" y="272" font-family="Arial" font-size="42" fill="#F8FAFC" font-weight="900">Enterprise vault dashboard</text>
+    <text x="146" y="309" font-family="Arial" font-size="18" fill="#99A8BD">Local accounts, CSV import, TOTP, and device-approved typing.</text>
+    <rect x="146" y="326" width="132" height="38" rx="16" fill="url(#acc)"/><text x="175" y="350" font-family="Arial" font-size="14" fill="#041016" font-weight="900">Add account</text>
+    <rect x="292" y="326" width="132" height="38" rx="16" fill="#58D5FF"/><text x="322" y="350" font-family="Arial" font-size="14" fill="#031118" font-weight="900">Import CSV</text>
+    <rect x="816" y="184" width="352" height="174" rx="30" fill="#0F172A" stroke="#1F2B44"/>
+    <text x="846" y="224" font-family="Arial" font-size="14" fill="#99A8BD">Portal typing</text><text x="846" y="254" font-family="Arial" font-size="28" fill="#F8FAFC" font-weight="900">Device approval</text>
+    <text x="846" y="298" font-family="Arial" font-size="14" fill="#99A8BD">2FA coverage</text><text x="846" y="328" font-family="Arial" font-size="28" fill="#7EE787" font-weight="900">Ready</text>
+    <g>
+      <rect x="112" y="388" width="242" height="90" rx="24" fill="#08111F" stroke="#1F2B44"/><text x="140" y="424" font-family="Arial" font-size="14" fill="#99A8BD">Accounts</text><text x="140" y="458" font-family="Arial" font-size="34" fill="#F8FAFC" font-weight="900">96 max</text>
+      <rect x="380" y="388" width="242" height="90" rx="24" fill="#08111F" stroke="#1F2B44"/><text x="408" y="424" font-family="Arial" font-size="14" fill="#99A8BD">Storage</text><text x="408" y="458" font-family="Arial" font-size="34" fill="#F8FAFC" font-weight="900">Encrypted</text>
+      <rect x="648" y="388" width="242" height="90" rx="24" fill="#08111F" stroke="#1F2B44"/><text x="676" y="424" font-family="Arial" font-size="14" fill="#99A8BD">Migration</text><text x="676" y="458" font-family="Arial" font-size="34" fill="#F8FAFC" font-weight="900">CSV</text>
+      <rect x="916" y="388" width="252" height="90" rx="24" fill="#08111F" stroke="#1F2B44"/><text x="944" y="424" font-family="Arial" font-size="14" fill="#99A8BD">Identity</text><text x="944" y="458" font-family="Arial" font-size="34" fill="#F8FAFC" font-weight="900">Offline icons</text>
+    </g>
+    <rect x="112" y="510" width="1056" height="110" rx="30" fill="#0F172A" stroke="#1F2B44"/>
+    <text x="144" y="550" font-family="Arial" font-size="20" fill="#F8FAFC" font-weight="900">Brand and release identity</text>
+    <text x="144" y="584" font-family="Arial" font-size="16" fill="#99A8BD">Professional, calm, local-first design language for community review and polished presentation.</text>
+  </g>
+</svg>

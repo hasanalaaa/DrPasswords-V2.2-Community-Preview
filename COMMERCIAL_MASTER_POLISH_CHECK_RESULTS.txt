@@ -1,0 +1,23 @@
+Dr. Passwords V2.2 - Commercial Master Polish Static Check
+
+Scope checked:
+- src/UiRenderer.cpp
+- src/PortalServer.cpp
+- include/UiRenderer.h
+- include/PortalServer.h
+- PASTE_THIS_IN_ARDUINO_IDE.ino
+
+Results:
+- Brace balance check: OK for checked files.
+- Portal showcase route: present at /showcase.
+- Portal renderShowcase(): present.
+- Brand assets folder: present.
+- Showroom offline page: present at showroom/index.html.
+- Showroom SVG mockups: present.
+- TFT_eSPI::color565 static-style usage removed from checked source to avoid non-static method compile issues.
+- PlatformIO/Arduino full hardware build: not run in this environment.
+
+Final required validation:
+- Run PlatformIO build.
+- Flash actual LILYGO T-Display-S3 1.9 inch board.
+- Test buttons, USB HID, BLE HID, portal login, CSV import, TOTP, backup, restore, screen rotation, and brightness.

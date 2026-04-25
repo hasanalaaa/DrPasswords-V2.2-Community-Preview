@@ -1,0 +1,1 @@
+This archive is customized only for LILYGO T-Display-S3 1.9 inch ESP32-S3/ST7789. Multi-board profiles were removed so users get one clear target and one PlatformIO environment.

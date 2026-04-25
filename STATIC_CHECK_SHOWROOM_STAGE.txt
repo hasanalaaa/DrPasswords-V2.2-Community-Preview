@@ -1,0 +1,13 @@
+Dr. Passwords V2.2 - Showroom / Commercial Master Polish static check
+
+Checks performed in this environment:
+- Verified source files exist after upgrade.
+- Verified device UI visual upgrade symbols are present.
+- Verified portal header/status chip upgrade is present.
+- Verified showroom SVG assets are present.
+- Regenerated Arduino IDE single-file exports from the updated component files.
+- Verified the single-file export includes the latest portal/showroom text.
+
+Limitations:
+- PlatformIO and Arduino CLI are not installed in this execution environment.
+- A real LILYGO T-Display-S3 1.9 inch hardware flash/build test is still required before public release or sale.

@@ -1,0 +1,26 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1200" y2="800"><stop stop-color="#050811"/><stop offset="1" stop-color="#08111F"/></linearGradient><linearGradient id="a" x1="110" y1="100" x2="1090" y2="700"><stop stop-color="#7EE787"/><stop offset="1" stop-color="#58D5FF"/></linearGradient></defs>
+  <rect width="1200" height="800" rx="48" fill="url(#g)"/>
+  <circle cx="200" cy="110" r="180" fill="#58D5FF" opacity=".12"/><circle cx="1030" cy="690" r="210" fill="#7EE787" opacity=".10"/>
+  <rect x="80" y="70" width="1040" height="660" rx="42" fill="#0B1220" stroke="#22324A" stroke-width="3"/>
+  <rect x="110" y="100" width="980" height="74" rx="28" fill="#0F172A" stroke="#27415C"/>
+  <rect x="134" y="113" width="48" height="48" rx="16" fill="url(#a)"/><text x="146" y="145" font-family="Arial" font-size="19" font-weight="900" fill="#041016">DP</text>
+  <text x="200" y="131" font-family="Arial" font-size="20" font-weight="800" fill="#F8FAFC">Dr. Passwords</text><text x="200" y="153" font-family="Arial" font-size="13" fill="#9FB2C8">Enterprise local secure portal</text>
+  <rect x="520" y="118" width="150" height="38" rx="19" fill="#101A2D" stroke="#22324A"/><text x="542" y="142" font-family="Arial" font-size="14" font-weight="800" fill="#F8FAFC">CSV Ready</text>
+  <rect x="682" y="118" width="180" height="38" rx="19" fill="#101A2D" stroke="#22324A"/><text x="704" y="142" font-family="Arial" font-size="14" font-weight="800" fill="#F8FAFC">Typing Approved</text>
+  <rect x="880" y="118" width="180" height="38" rx="19" fill="#122B2D" stroke="#7EE787"/><text x="903" y="142" font-family="Arial" font-size="14" font-weight="800" fill="#7EE787">Showcase</text>
+  <rect x="110" y="206" width="630" height="176" rx="32" fill="#0F172A" stroke="#22324A"/>
+  <text x="140" y="245" font-family="Arial" font-size="15" letter-spacing="4" font-weight="800" fill="#7EE787">COMMAND CENTER</text>
+  <text x="140" y="292" font-family="Arial" font-size="44" font-weight="900" fill="#F8FAFC">Enterprise vault dashboard</text>
+  <text x="140" y="334" font-family="Arial" font-size="21" fill="#AAB8C8">Local-only account management, CSV migration, TOTP, and approval-first typing.</text>
+  <rect x="770" y="206" width="320" height="176" rx="32" fill="#0F172A" stroke="#22324A"/>
+  <text x="800" y="244" font-family="Arial" font-size="16" fill="#9FB2C8">Portal typing</text><text x="800" y="284" font-family="Arial" font-size="32" font-weight="900" fill="#7EE787">Device approval</text>
+  <text x="800" y="330" font-family="Arial" font-size="16" fill="#9FB2C8">2FA coverage</text><text x="930" y="330" font-family="Arial" font-size="16" fill="#F8FAFC">Ready</text>
+  <rect x="110" y="414" width="228" height="108" rx="26" fill="#0F172A" stroke="#22324A"/><text x="138" y="454" font-family="Arial" font-size="16" fill="#9FB2C8">Accounts</text><text x="138" y="498" font-family="Arial" font-size="40" font-weight="900" fill="#F8FAFC">96</text>
+  <rect x="362" y="414" width="228" height="108" rx="26" fill="#0F172A" stroke="#22324A"/><text x="390" y="454" font-family="Arial" font-size="16" fill="#9FB2C8">Groups</text><text x="390" y="498" font-family="Arial" font-size="40" font-weight="900" fill="#F8FAFC">24</text>
+  <rect x="614" y="414" width="228" height="108" rx="26" fill="#0F172A" stroke="#22324A"/><text x="642" y="454" font-family="Arial" font-size="16" fill="#9FB2C8">Favorites</text><text x="642" y="498" font-family="Arial" font-size="40" font-weight="900" fill="#F8FAFC">8</text>
+  <rect x="866" y="414" width="224" height="108" rx="26" fill="#0F172A" stroke="#22324A"/><text x="894" y="454" font-family="Arial" font-size="16" fill="#9FB2C8">TOTP entries</text><text x="894" y="498" font-family="Arial" font-size="40" font-weight="900" fill="#F8FAFC">16</text>
+  <rect x="110" y="560" width="980" height="118" rx="32" fill="#0F172A" stroke="#22324A"/>
+  <text x="140" y="605" font-family="Arial" font-size="25" font-weight="900" fill="#F8FAFC">Showroom / Commercial Master Polish</text>
+  <text x="140" y="642" font-family="Arial" font-size="20" fill="#AAB8C8">A branded local portal with a premium interface, simple workflow, and strong-by-default security posture.</text>
+</svg>

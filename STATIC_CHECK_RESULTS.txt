@@ -1,0 +1,15 @@
+Dr. Passwords V2.2 - LILYGO T-Display-S3 1.9 dedicated package check
+
+[OK] single PlatformIO env
+[OK] dedicated env name present
+[OK] USB OTG/TinyUSB flag enabled
+[OK] USB CDC on boot enabled
+[OK] TFT Setup206 id present
+[OK] ST7789 pin D0..D7 present
+[OK] custom 16MB partition file present
+[OK] forbidden token absent: DRP_PROFILE_GENERIC_ORIGINAL
+[OK] forbidden token absent: DRP_PROFILE_CUSTOM
+[OK] forbidden token absent: DRP_PROFILE_T_DISPLAY_PICOC3_ESP32S3_1_9
+[OK] forbidden token absent: t-display-picoc3
+
+Note: PlatformIO/Arduino CLI were not installed in this environment, so this is a static package consistency check, not a real firmware compile.

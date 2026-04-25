@@ -1,0 +1,1 @@
+Dedicated Dr. Passwords V2.2 build for LILYGO T-Display-S3 1.9 inch ESP32-S3/ST7789 with first-run PIN setup, security hardening, CSV import, local portal, and professional UI.

@@ -1,0 +1,23 @@
+Dr. Passwords V2.2 Commercial Master static checks
+Hardware build was not run in this environment. Run PlatformIO on real hardware before release.
+
+[OK] PlatformIO config exists
+[OK] Board profile is LILYGO T-Display-S3 only
+[OK] Portal showcase route exists
+[OK] renderShowcase declared
+[OK] Visual identity assets exist
+[OK] Showroom static preview exists
+[OK] Arduino single-file regenerated with showcase
+[OK] Root single-file regenerated with showcase
+[OK] Balanced braces: src/PortalServer.cpp
+[OK] Balanced parentheses: src/PortalServer.cpp
+[OK] Balanced braces: src/UiRenderer.cpp
+[OK] Balanced parentheses: src/UiRenderer.cpp
+[OK] Balanced braces: include/PortalServer.h
+[OK] Balanced parentheses: include/PortalServer.h
+[OK] Balanced braces: include/UiRenderer.h
+[OK] Balanced parentheses: include/UiRenderer.h
+[OK] Balanced braces: arduino_ide/PASTE_THIS_IN_ARDUINO_IDE.ino
+[OK] Balanced parentheses: arduino_ide/PASTE_THIS_IN_ARDUINO_IDE.ino
+
+Summary: 18 / 18 checks passed

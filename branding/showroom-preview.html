@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dr. Passwords Showroom Preview</title>
+  <style>
+    :root{--bg:#050811;--panel:#0f172a;--line:rgba(148,163,184,.18);--text:#f8fafc;--muted:#9caec4;--accent:#7ee787;--accent2:#58d5ff}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 15% 10%,rgba(88,213,255,.22),transparent 28%),radial-gradient(circle at 85% 0%,rgba(126,231,135,.16),transparent 30%),linear-gradient(135deg,#050811,#08111f);font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Arial,sans-serif;color:var(--text);padding:28px}
+    .wrap{max-width:1180px;margin:auto}.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}.card{background:linear-gradient(180deg,rgba(15,23,42,.92),rgba(15,23,42,.68));border:1px solid var(--line);border-radius:32px;box-shadow:0 26px 80px rgba(0,0,0,.45);padding:28px}.eyebrow{color:var(--accent);letter-spacing:.18em;text-transform:uppercase;font-weight:900;font-size:12px}.title{font-size:clamp(42px,6vw,76px);line-height:.95;margin:12px 0}.muted{color:var(--muted)}.device{width:min(360px,100%);margin:auto;border-radius:42px;background:#070b14;border:1px solid rgba(255,255,255,.12);padding:28px 18px;box-shadow:0 40px 120px rgba(0,0,0,.6)}.screen{border-radius:24px;background:linear-gradient(180deg,#07101e,#0d1828);padding:18px;border:1px solid rgba(255,255,255,.12)}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.brand{font-weight:900;color:var(--accent2)}.badge{font-size:11px;padding:5px 8px;border-radius:999px;background:rgba(126,231,135,.14);color:var(--accent)}.row{display:flex;align-items:center;gap:12px;margin:9px 0;padding:10px;border-radius:14px;background:rgba(255,255,255,.04)}.row.sel{background:linear-gradient(135deg,rgba(126,231,135,.18),rgba(88,213,255,.15));border:1px solid rgba(126,231,135,.35)}.dot{width:28px;height:28px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#061018;display:grid;place-items:center;font-weight:900}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:22px}.mini{padding:18px;border-radius:24px;background:rgba(8,13,24,.6);border:1px solid var(--line)}@media(max-width:860px){.hero{grid-template-columns:1fr}.title{font-size:44px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="card">
+        <div class="eyebrow">Commercial master polish</div>
+        <h1 class="title">Dr. Passwords</h1>
+        <p class="muted">A premium local-first password vault experience for LILYGO T-Display-S3 1.9 inch: encrypted storage, CSV migration, TOTP, and approval-first typing.</p>
+        <div class="grid">
+          <div class="mini"><b>No default PIN</b><p class="muted">First-run setup forces a private PIN.</p></div>
+          <div class="mini"><b>Local portal</b><p class="muted">No cloud account and no external logo lookup.</p></div>
+          <div class="mini"><b>Device approval</b><p class="muted">Sensitive portal typing needs the user holding OK.</p></div>
+        </div>
+      </div>
+      <div class="device">
+        <div class="screen">
+          <div class="top"><span class="brand">Dr. Passwords</span><span class="badge">USB</span></div>
+          <div class="row sel"><span class="dot">F</span><b>Favorites</b></div>
+          <div class="row"><span class="dot">A</span><b>All Accounts</b></div>
+          <div class="row"><span class="dot">O</span><b>Quick TOTP</b></div>
+          <div class="row"><span class="dot">C</span><b>Settings</b></div>
+          <div class="row"><span class="dot">N</span><b>Secure Portal</b></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
